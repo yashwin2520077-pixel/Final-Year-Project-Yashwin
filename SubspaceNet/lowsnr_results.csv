@@ -1,0 +1,5 @@
+SNR,Classical,Vanilla,Adaptive (original),+ fixed polynomial,+ spectrum root selection,+ forward-backward,+ both (spectrum + FB)
+-10,13.046,7.815,7.879,7.879,8.199,7.839,8.080
+-5,7.381,5.750,5.952,5.952,6.019,5.951,6.017
+5,6.691,6.368,5.800,5.800,5.909,5.855,5.918
+10,6.621,7.616,5.909,5.909,5.937,5.938,5.972
